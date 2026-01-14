@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui;
+}
+
+body {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.header {
+  background: linear-gradient(135deg, #6366f1, #22c55e);
+  color: white;
+  padding: 34px;
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.08);
+}
+
+.card.full {
+  grid-column: span 2;
+}
+
+h2 {
+  margin-bottom: 16px;
+}
+
+label {
+  margin-top: 12px;
+  display: block;
+  font-weight: 500;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+}
+
+.primary-btn {
+  margin-top: 18px;
+  width: 100%;
+  padding: 14px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Task Cards */
+.task {
+  background: #f8fafc;
+  padding: 14px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.badge.pending { background: #e0e7ff; }
+.badge.running { background: #fef3c7; }
+.badge.success { background: #dcfce7; }
+.badge.failed { background: #fee2e2; }
+.badge.cancelled { background: #e5e7eb; }
+
+.progress {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 6px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.progress span {
+  height: 100%;
+  display: block;
+  width: 0%;
+  background: linear-gradient(90deg, #22c55e, #4ade80);
+  transition: width 0.3s ease;
+}
+
+.task button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #1f2937;
+  color: white;
+  cursor: pointer;
+}
+
+/* Logs */
+.log {
+  background: #020617;
+  color: #e5e7eb;
+  padding: 16px;
+  border-radius: 14px;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.log li {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.footer {
+  text-align: center;
+  padding: 16px;
+  background: #e0e7ff;
+  margin-top: 40px;
+}

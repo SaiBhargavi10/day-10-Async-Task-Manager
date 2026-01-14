@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Async Task Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="header">
+  <h1>Async Task Manager</h1>
+  <p>Visualize async/await, promises, and task execution</p>
+</header>
+
+<main class="container">
+
+  <!-- STEP 1 -->
+  <section class="card">
+    <h2>🛠 Create Task</h2>
+
+    <label>Task Name</label>
+    <input id="taskName" placeholder="e.g. Upload File" />
+
+    <label>Delay (seconds)</label>
+    <input id="taskDelay" type="number" value="4" min="1" />
+
+    <label>Expected Result</label>
+    <select id="taskResult">
+      <option value="success">Success</option>
+      <option value="failure">Failure</option>
+    </select>
+
+    <label>Execution Mode</label>
+    <select id="executionMode">
+      <option value="parallel">Parallel</option>
+      <option value="sequential">Sequential</option>
+    </select>
+
+    <button id="addTaskBtn" class="primary-btn">Add Task</button>
+  </section>
+
+  <!-- STEP 2 -->
+  <section class="card">
+    <h2>📋 Task Queue</h2>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- STEP 3 -->
+  <section class="card full">
+    <h2>📊 Async Execution Log</h2>
+    <ul id="log" class="log"></ul>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Async Task Manager</p>
+</footer>
+
+<script src="js/taskEngine.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
